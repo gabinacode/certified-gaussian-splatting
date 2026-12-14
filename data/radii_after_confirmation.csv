@@ -1,0 +1,17 @@
+renderer,center_mm,method,max_radius_from_union_mm,total_budget_with_optional_confirmation_s,actual_total_charge_s,conditional_confirmation_performed,certificate_scope
+analytic,-15.3125,q2_color,0.96875,165,121.10355729749426,True,conditional_real_arithmetic_only
+analytic,-15.3125,native_lsr,0.96875,165,134.9722480729688,True,conditional_real_arithmetic_only
+analytic,-5.3125,q2_color,0.19531249999999997,165,142.07833654782735,True,conditional_real_arithmetic_only
+analytic,-5.3125,native_lsr,0.19531249999999997,165,141.68932330072857,True,conditional_real_arithmetic_only
+analytic,4.6875,q2_color,1.0,165,92.48141358792782,False,conditional_real_arithmetic_only
+analytic,4.6875,native_lsr,1.0,165,103.29859998449683,False,conditional_real_arithmetic_only
+analytic,14.6875,q2_color,0.25,165,109.16786698298529,False,conditional_real_arithmetic_only
+analytic,14.6875,native_lsr,0.25,165,111.3837531064637,False,conditional_real_arithmetic_only
+concrete,-15.3125,q2_color,0.0,165,137.3426921935752,False,conditional_real_arithmetic_only
+concrete,-15.3125,native_lsr,0.0,165,138.26762299984694,False,conditional_real_arithmetic_only
+concrete,-5.3125,q2_color,0.25,165,113.24220615834929,False,conditional_real_arithmetic_only
+concrete,-5.3125,native_lsr,0.25,165,111.44720574701205,False,conditional_real_arithmetic_only
+concrete,4.6875,q2_color,0.19531249999999997,165,137.478599680122,False,conditional_real_arithmetic_only
+concrete,4.6875,native_lsr,0.1875,165,138.03642182215117,False,conditional_real_arithmetic_only
+concrete,14.6875,q2_color,1.0,165,92.60307239717804,False,conditional_real_arithmetic_only
+concrete,14.6875,native_lsr,1.0,165,103.94550917553715,False,conditional_real_arithmetic_only

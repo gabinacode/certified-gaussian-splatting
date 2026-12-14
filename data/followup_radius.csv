@@ -1,0 +1,11 @@
+tag,renderer,center_mm,radius_mm,method,budget_s,certified,certified_fraction_exact,certified_fraction,successful_leaves,attempts,failed_attempts,actual_charge_s,overrun_s,exceptions,certificate_scope
+followup_radius,analytic,-15.3125,0.96875,q2_color,30,1,1,1.0,5,9,4,18.5543168077711,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-15.3125,0.96875,native_lsr,30,1,1,1.0,4,7,3,22.67333677294664,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-15.3125,0.96875,q1_color,30,1,1,1.0,5,9,4,17.811103653162718,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-15.3125,0.96875,q2_plain,30,1,1,1.0,6,11,5,20.89448640192859,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-15.3125,0.96875,q1_plain,30,1,1,1.0,6,11,5,20.939434435684234,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-5.3125,0.19531249999999997,q2_color,30,1,1,1.0,1,1,0,2.094271673820913,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-5.3125,0.19531249999999997,native_lsr,30,1,1,1.0,1,1,0,3.260414660675451,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-5.3125,0.19531249999999997,q1_color,30,1,1,1.0,1,1,0,2.101429021684453,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-5.3125,0.19531249999999997,q2_plain,30,1,1,1.0,1,1,0,2.0522837545722723,0.0,0,conditional_real_arithmetic_only
+followup_radius,analytic,-5.3125,0.19531249999999997,q1_plain,30,1,1,1.0,1,1,0,2.059747030492872,0.0,0,conditional_real_arithmetic_only

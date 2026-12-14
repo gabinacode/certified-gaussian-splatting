@@ -1,0 +1,12 @@
+{
+  "purpose": "Conditional confirmation and causal ablation of any radius advantage; existing checkpoints and centers only",
+  "frozen_before_followup_execution": true,
+  "trigger": "primary radius union for q2_color exceeds native_lsr by more than 1e-12 m",
+  "selection": "first two winning pairs in renderer/center protocol order with distinct center values; at most two problems",
+  "radius": "the larger central radius obtained by q2_color in the primary search",
+  "methods": ["q2_color", "native_lsr", "q1_color", "q2_plain", "q1_plain"],
+  "budget_seconds_per_method_and_problem": 30,
+  "max_depth": 6,
+  "interpretation": "fresh full-domain run at the selected radius; no reuse of prior certificate leaves; all failed attempts billed; this extra budget is reported separately and never credited to the primary 135s radius comparison",
+  "stop": "No new poses, checkpoints, scenes, training, method design or subsequent tuning"
+}

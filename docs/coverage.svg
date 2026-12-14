@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="550" viewBox="0 0 920 550">
+<title>Share of each camera interval verified at 30 seconds</title>
+<rect width="920" height="550" fill="#f7fafc" rx="12"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#16374c">
+<text x="26" y="37" font-size="24" fill="#16374c" font-weight="700">How much of each camera path was verified?</text>
+<text x="26" y="65" font-size="15" fill="#16374c" font-weight="400">30 seconds per test   /   1 cm error tolerance   /   24 paired tests on one scene</text>
+<text x="26" y="112" font-size="19" fill="#00766c" font-weight="700">Quadratic</text>
+<text x="276" y="112" font-size="18" fill="#00766c" font-weight="700">57.2% mean</text>
+<text x="26" y="145" font-size="13" fill="#16374c" font-weight="400">Centre (mm)</text>
+<text x="140" y="145" font-size="14" fill="#16374c" font-weight="700">±0.25 mm</text>
+<text x="242" y="145" font-size="14" fill="#16374c" font-weight="700">±1 mm</text>
+<text x="344" y="145" font-size="14" fill="#16374c" font-weight="700">±4 mm</text>
+<text x="26" y="203" font-size="14" fill="#16374c" font-weight="400">-15.3125</text>
+<text x="26" y="173" font-size="13" fill="#00766c" font-weight="700">Analytic renderer</text>
+<rect x="130" y="183" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="142" y="202" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="232" y="183" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.9853"/>
+<text x="244" y="202" font-size="14" fill="white" font-weight="600">98.4%</text>
+<rect x="334" y="183" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.1187"/>
+<text x="346" y="202" font-size="14" fill="#10293d" font-weight="600">6.2%</text>
+<text x="26" y="238" font-size="14" fill="#16374c" font-weight="400">-5.3125</text>
+<rect x="130" y="218" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.8972"/>
+<text x="142" y="237" font-size="14" fill="white" font-weight="600">89.1%</text>
+<rect x="232" y="218" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.8237"/>
+<text x="244" y="237" font-size="14" fill="white" font-weight="600">81.2%</text>
+<rect x="334" y="218" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.1187"/>
+<text x="346" y="237" font-size="14" fill="#10293d" font-weight="600">6.2%</text>
+<text x="26" y="273" font-size="14" fill="#16374c" font-weight="400">+4.6875</text>
+<rect x="130" y="253" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="142" y="272" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="232" y="253" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="244" y="272" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="334" y="253" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="272" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="308" font-size="14" fill="#16374c" font-weight="400">+14.6875</text>
+<rect x="130" y="288" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="142" y="307" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="232" y="288" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.7063"/>
+<text x="244" y="307" font-size="14" fill="white" font-weight="600">68.8%</text>
+<rect x="334" y="288" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="307" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="385" font-size="14" fill="#16374c" font-weight="400">-15.3125</text>
+<text x="26" y="355" font-size="13" fill="#00766c" font-weight="700">Concrete renderer</text>
+<rect x="130" y="365" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.7063"/>
+<text x="142" y="384" font-size="14" fill="white" font-weight="600">68.8%</text>
+<rect x="232" y="365" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.4713"/>
+<text x="244" y="384" font-size="14" fill="#10293d" font-weight="600">43.8%</text>
+<rect x="334" y="365" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="384" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="420" font-size="14" fill="#16374c" font-weight="400">-5.3125</text>
+<rect x="130" y="400" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="142" y="419" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="232" y="400" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.7650"/>
+<text x="244" y="419" font-size="14" fill="white" font-weight="600">75.0%</text>
+<rect x="334" y="400" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="419" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="455" font-size="14" fill="#16374c" font-weight="400">+4.6875</text>
+<rect x="130" y="435" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.9706"/>
+<text x="142" y="454" font-size="14" fill="white" font-weight="600">96.9%</text>
+<rect x="232" y="435" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.4125"/>
+<text x="244" y="454" font-size="14" fill="#10293d" font-weight="600">37.5%</text>
+<rect x="334" y="435" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="454" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="490" font-size="14" fill="#16374c" font-weight="400">+14.6875</text>
+<rect x="130" y="470" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="142" y="489" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="232" y="470" width="80" height="27" rx="4" fill="#00766c" fill-opacity="1.0000"/>
+<text x="244" y="489" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="334" y="470" width="80" height="27" rx="4" fill="#00766c" fill-opacity="0.0600"/>
+<text x="346" y="489" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="112" font-size="19" fill="#526987" font-weight="700">LSR + CROWN</text>
+<text x="728" y="112" font-size="18" fill="#526987" font-weight="700">49.7% mean</text>
+<text x="478" y="145" font-size="13" fill="#16374c" font-weight="400">Centre (mm)</text>
+<text x="592" y="145" font-size="14" fill="#16374c" font-weight="700">±0.25 mm</text>
+<text x="694" y="145" font-size="14" fill="#16374c" font-weight="700">±1 mm</text>
+<text x="796" y="145" font-size="14" fill="#16374c" font-weight="700">±4 mm</text>
+<text x="478" y="203" font-size="14" fill="#16374c" font-weight="400">-15.3125</text>
+<text x="478" y="173" font-size="13" fill="#526987" font-weight="700">Analytic renderer</text>
+<rect x="582" y="183" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="594" y="202" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="684" y="183" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.8825"/>
+<text x="696" y="202" font-size="14" fill="white" font-weight="600">87.5%</text>
+<rect x="786" y="183" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="202" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="238" font-size="14" fill="#16374c" font-weight="400">-5.3125</text>
+<rect x="582" y="218" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.8825"/>
+<text x="594" y="237" font-size="14" fill="white" font-weight="600">87.5%</text>
+<rect x="684" y="218" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.6475"/>
+<text x="696" y="237" font-size="14" fill="#10293d" font-weight="600">62.5%</text>
+<rect x="786" y="218" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="237" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="273" font-size="14" fill="#16374c" font-weight="400">+4.6875</text>
+<rect x="582" y="253" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="594" y="272" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="684" y="253" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="696" y="272" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="786" y="253" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="272" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="308" font-size="14" fill="#16374c" font-weight="400">+14.6875</text>
+<rect x="582" y="288" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="594" y="307" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="684" y="288" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.4125"/>
+<text x="696" y="307" font-size="14" fill="#10293d" font-weight="600">37.5%</text>
+<rect x="786" y="288" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="307" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="385" font-size="14" fill="#16374c" font-weight="400">-15.3125</text>
+<text x="478" y="355" font-size="13" fill="#526987" font-weight="700">Concrete renderer</text>
+<rect x="582" y="365" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.4125"/>
+<text x="594" y="384" font-size="14" fill="#10293d" font-weight="600">37.5%</text>
+<rect x="684" y="365" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.2950"/>
+<text x="696" y="384" font-size="14" fill="#10293d" font-weight="600">25.0%</text>
+<rect x="786" y="365" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="384" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="420" font-size="14" fill="#16374c" font-weight="400">-5.3125</text>
+<rect x="582" y="400" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="594" y="419" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="684" y="400" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.4125"/>
+<text x="696" y="419" font-size="14" fill="#10293d" font-weight="600">37.5%</text>
+<rect x="786" y="400" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="419" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="455" font-size="14" fill="#16374c" font-weight="400">+4.6875</text>
+<rect x="582" y="435" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.9412"/>
+<text x="594" y="454" font-size="14" fill="white" font-weight="600">93.8%</text>
+<rect x="684" y="435" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.2950"/>
+<text x="696" y="454" font-size="14" fill="#10293d" font-weight="600">25.0%</text>
+<rect x="786" y="435" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="454" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="478" y="490" font-size="14" fill="#16374c" font-weight="400">+14.6875</text>
+<rect x="582" y="470" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="594" y="489" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="684" y="470" width="80" height="27" rx="4" fill="#526987" fill-opacity="1.0000"/>
+<text x="696" y="489" font-size="14" fill="white" font-weight="600">100.0%</text>
+<rect x="786" y="470" width="80" height="27" rx="4" fill="#526987" fill-opacity="0.0600"/>
+<text x="798" y="489" font-size="14" fill="#10293d" font-weight="600">0.0%</text>
+<text x="26" y="530" font-size="14" fill="#16374c" font-weight="400">Columns show the radius of camera motion. An unverified interval may still meet the error tolerance.</text>
+</g></svg>
